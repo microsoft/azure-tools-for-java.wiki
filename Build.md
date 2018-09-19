@@ -1,1 +1,0 @@
-TBD: This page explains how to build the repository for Eclipse and IntelliJ plugins.
