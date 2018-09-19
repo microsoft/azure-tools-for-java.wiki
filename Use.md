@@ -1,1 +1,0 @@
-TBD: How to use the plugins
