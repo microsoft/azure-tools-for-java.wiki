@@ -97,4 +97,6 @@ Click to select on one of your functions, and right click, select *Show Properti
 ![image](https://user-images.githubusercontent.com/17075863/75537085-5699eb00-5a51-11ea-9345-16a18e9e9638.png)
 
 
-Right click on the *HttpTest*, and select *Trigger*, you will see that the browser is opened with the trigger URL.
+Right click on the *HttpTest*, and select *Trigger Function*, you will see that the browser is opened with the trigger URL.
+
+![image](https://user-images.githubusercontent.com/17075863/75677527-a1706880-5cc6-11ea-9d4e-578ed7abcc10.png)
