@@ -27,7 +27,7 @@
 
 - Custom binding is not supported
 
-- only HttpTrigger is supported to be triggered for Azure Functions
+- Triggers other than HttpTrigger are supported to be triggered for Azure Functions
 
 - Multiple instances of local run is not supported
 
