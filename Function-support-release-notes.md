@@ -17,8 +17,6 @@
 - Create/Deploy azure functions
 
 
-
-
 ### Known Issues
 
 - Create Gradle project is not supported
