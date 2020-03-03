@@ -7,13 +7,13 @@
 
 - Local run/debug functions
 
-- List/view existing function apps
+- Create/deploy Function apps on Azure
 
-- Stop/start/restart function app
+- List/view existing Function apps on Azure
+
+- Stop/start/restart Function apps on Azure
 
 - Trigger azure functions
-
-- Create/Deploy azure functions
 
 
 ### Known Issues
