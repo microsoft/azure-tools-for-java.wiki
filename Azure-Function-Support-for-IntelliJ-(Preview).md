@@ -1,4 +1,3 @@
-# Azure Function Support for IntelliJ  (Preview)
 
 > Notice: Function support is still in alpha stage, UI and functionality may be changed or removed in the stable release.
 
