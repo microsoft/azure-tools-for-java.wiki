@@ -1,4 +1,3 @@
-## Release note for function support
 
 ### New Feature for Functions
 
