@@ -5,8 +5,7 @@
 
 You may get the alpha bits for :
 
-- IntelliJ 2019.2.4 : [azure-toolkit-for-intellij-2019.2.4.zip](https://dev.azure.com/mseng/_apis/resources/Containers/12428796/drop?itemPath=drop%2Fazure-toolkit-for-intellij-2019.2.4.develop.11620752.03-02-2020.zip)
-- IntelliJ 2019.3.3 : [azure-toolkit-for-intellij-2019.3.zip](https://dev.azure.com/mseng/_apis/resources/Containers/12446142/drop?itemPath=drop%2Fazure-toolkit-for-intellij-2019.3.develop.11624924.03-03-2020.zip)
+- IntelliJ 2019.3.3 : [azure-toolkit-for-intellij-2019.3.zip](https://dev.azure.com/mseng/_apis/resources/Containers/12559256/drop?itemPath=drop%2Fazure-toolkit-for-intellij-2019.3.develop.11673353.03-10-2020.zip)
 
 ## Prerequisites 
 - JDK 1.8
