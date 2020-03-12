@@ -11,7 +11,7 @@ You may get the alpha bits for :
 - JDK 1.8
 - [Maven 3.5.0+](https://maven.apache.org/download.cgi)
 - Latest [Function Core Tools](https://github.com/Azure/azure-functions-core-tools)
-- [IntelliJ IDEA (2019.2.4 or 2019.3.3)](https://www.jetbrains.com/idea/download/other.html)
+- [IntelliJ IDEA (2019.3.3)](https://www.jetbrains.com/idea/download/other.html)
 #### Installation
 
 1. Open IntelliJ Welcom dialog(if you have opened a project previously, open `File -> Close Project` to show the welcome dialog), Select *Configure* and *Plugins* to open the plugin configuration dialog
