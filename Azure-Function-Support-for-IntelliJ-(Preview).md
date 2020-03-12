@@ -1,7 +1,7 @@
 
 > Notice: Function support is still in alpha stage, UI and functionality may be changed or removed in the stable release.
 
-## Alpha Bits:
+## Preview Bits:
 
 You may get the alpha bits for :
 
