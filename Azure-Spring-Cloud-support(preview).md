@@ -28,12 +28,12 @@
 
 You may get the alpha bits for :
 
-- IntelliJ 2019.3.3 : [azure-toolkit-for-intellij-2019.3.zip](https://mseng.visualstudio.com/_apis/resources/Containers/12765418/drop?itemPath=drop%2Fazure-toolkit-for-intellij-2019.2.4.develop.11740684.03-20-2020.zip)
+- IntelliJ 2019.2.3 : [azure-toolkit-for-intellij-2019.2.4.develop.11740684.03-20-2020.zip](https://mseng.visualstudio.com/_apis/resources/Containers/12765418/drop?itemPath=drop%2Fazure-toolkit-for-intellij-2019.2.4.develop.11740684.03-20-2020.zip)
 
 ## Prerequisites 
 - JDK 1.8
 - [Maven 3.5.0+](https://maven.apache.org/download.cgi)
-- [IntelliJ IDEA (2019.3.3)](https://www.jetbrains.com/idea/download/other.html)
+- [IntelliJ IDEA (2019.2.4)](https://www.jetbrains.com/idea/download/other.html)
 
 #### Installation
 
