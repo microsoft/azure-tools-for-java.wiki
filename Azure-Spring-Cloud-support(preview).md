@@ -112,6 +112,7 @@ You may get the alpha bits for :
 
 #### Add Azure specific dependencies
 You need to read this [tutorial](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-tutorial-prepare-app-deployment) for Azure specific dependencies, to simplify the steps to configure dependencies, this plugin provides the dependency management for you. Open the *pom.xml* file in Intellij, right click on the editor, select *Add Azure Spring Cloud dependency* menu, wait a few minutes for the dependency resolving, it will update your *pom.xml* file with the compatible latest version mentioned in this [tutorial](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-tutorial-prepare-app-deployment) 
+
 ![image](https://user-images.githubusercontent.com/17075863/77135508-e1e12c00-6aa5-11ea-9abb-2bd720a3b1e9.png)
 
 #### Show streaming logs
