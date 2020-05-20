@@ -1,11 +1,12 @@
 # Azure Toolkit for IntelliJ
 
 ## 3.36.0 - Current Release
+Azure Toolkit support Log Streaming for app service now! You could get the live log with log streaming in explorer with simple click.
+
+![logstreaming](https://user-images.githubusercontent.com/12445236/82419555-2b9fc000-9ab1-11ea-8165-0c7fa1b97933.gif)
 
 ### Added
 - Support log streaming for webapp
-    You could get the live log with log streaming in explorer with simple click.
-    ![logStreaming](https://user-images.githubusercontent.com/12445236/82225980-7c4fd580-9958-11ea-9891-473d98ad40a5.gif)
 - Support open portal Live Metrics Stream for linux function app 
 - Validate Azure dependencies version before deploying
 - Tag log line with log source(azuretool, livy, driver.stderr) for Spark batch job logs and interactive session logs
