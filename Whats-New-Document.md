@@ -1,4 +1,4 @@
-# Azure Toolkit for IntelliJ
+# What's new in Azure Toolkit for IntelliJ
 
 ## 3.36.0 - Current Release
 Azure Toolkit support Log Streaming for app service now! You could get the live log with log streaming in explorer with simple click.
