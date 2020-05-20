@@ -56,7 +56,7 @@ You could have full Azure Spring Cloud experience in IntelliJ Toolkit, which clu
 
 We are proud to announce the support for [Azure Functions](https://azure.microsoft.com/en-us/services/functions/) in Azure Toolkit!
 
-Full Azure Function experience are enabled in IntelliJ Toolkit now, which cludes create Function projects, running function locally and deploy your function to Azure. Please refer  [quick start](https://docs.microsoft.com/azure/developer/java/toolkit-for-intellij/quickstart-functions?source=intellijwhatsnew) to try Azure Functions with IntelliJ.
+Full Azure Function experience are enabled in IntelliJ Toolkit now, which includes create Function projects, running function app locally and deploy your function app to Azure. Please refer  [quick start](https://docs.microsoft.com/azure/developer/java/toolkit-for-intellij/quickstart-functions?source=intellijwhatsnew) to try Azure Functions with IntelliJ.
 
 ![Azure Functions](https://user-images.githubusercontent.com/12445236/82418602-c26b7d00-9aaf-11ea-8864-af8d43be713d.jpg)
 
