@@ -1,6 +1,29 @@
 # What's new in Azure Toolkit for IntelliJ
 
-## 3.36.0 - Current Release
+- [New Features](#)
+  - [App Service Log Streaming](#3360)
+  - [Azure Spring Cloud Support](#3350)
+  - [Azure Function Support](#3340)
+
+
+## 3.37.0(Current Release)
+
+### Added
+- Add what's new document in Azure menu
+- Filter unsupported regions when creating new app service plan
+
+#### Changed
+- Sort Spark on Cosmos Serverless jobs in descending order by job submission time
+
+#### Fixed
+- Fixed Spark batch job submission skipped after uploading artifact to SQL Server big data cluster issue
+- Fixed no permission issue after submitting Spark batch job to ESP HDInsight cluster with ADLS Gen2 as default storage account type
+- [#4370](https://github.com/microsoft/azure-tools-for-java/issues/4370) Fixes NPE while loading Function deployment panel
+- [#4347](https://github.com/microsoft/azure-tools-for-java/issues/4347) Fixes NPE while getting action status
+- [#4380](https://github.com/microsoft/azure-tools-for-java/pull/4380) Fixes validation may freeze UI in spring cloud deployment panel
+- [#4350](https://github.com/microsoft/azure-tools-for-java/issues/4350) Fixes null value in spring cloud property view
+
+## 3.36.0
 Azure Toolkit support Log Streaming for App Service now! You could get the live log with log streaming in explorer with simple click.
 
 ![logstreaming](https://user-images.githubusercontent.com/12445236/82419555-2b9fc000-9ab1-11ea-8165-0c7fa1b97933.gif)
@@ -26,8 +49,6 @@ We are proud to announce the support for [Azure Spring Cloud](https://docs.micro
 You could have full Azure Spring Cloud experience in IntelliJ Toolkit, which cludes resolve project dependencies, create/deploy and troubleshooting spring cloud apps. You may try the azure spring cloud in intellij toolkit with the [quick start](https://docs.microsoft.com/en-us/azure/spring-cloud/spring-cloud-tutorial-intellij-deploy-apps?source=intellijwhatsnew)
 
 ![Azure Spring Cloud](https://user-images.githubusercontent.com/12445236/82417195-c4344100-9aad-11ea-9791-fd0f33f446cd.png)
-
-
 
 ### Added
 - Add Azure Spring Cloud support in Azure Toolkits
@@ -60,7 +81,6 @@ We are proud to announce the support for [Azure Functions](https://azure.microso
 Full Azure Function experience are enabled in IntelliJ Toolkit now, which includes create Function projects, running function app locally and deploy your function app to Azure. Please refer  [quick start](https://docs.microsoft.com/azure/developer/java/toolkit-for-intellij/quickstart-functions?source=intellijwhatsnew) to try Azure Functions with IntelliJ.
 
 ![Azure Functions](https://user-images.githubusercontent.com/12445236/82418602-c26b7d00-9aaf-11ea-8864-af8d43be713d.jpg)
-
 
 ### Added
 - Add Azure Function support in Azure Toolkits
