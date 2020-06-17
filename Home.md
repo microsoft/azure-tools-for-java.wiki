@@ -1,2 +1,2 @@
-Welcome to the azure-tools-for-java wiki!
-[FAQ](faq.md)
+Here are the list of all wiki pages:
+* [FAQ](faq)
