@@ -7,3 +7,7 @@ curl https://gist.githubusercontent.com/depressiveRobot/9cb8f799c970f0cd57ea/raw
 chmod +x osx-intellij-set-path.sh
 ./osx-intellij-set-path.sh "/Applications/IntelliJ IDEA.app" "$PATH"
 ```
+
+2. How to get the function core tools path
+- Windows: Please execute `where func` in cmd
+- Mac/Linux: Please execute `which func` in bash
