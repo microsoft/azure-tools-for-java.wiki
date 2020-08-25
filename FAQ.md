@@ -10,4 +10,6 @@ chmod +x osx-intellij-set-path.sh
 
 2. How to get the function core tools path
 - Windows: Please execute `where func` in cmd
+    * If you install function core tools with npm, you may get two result with `where func`, please use the result with `func.cmd` as the function core tools path in function run configuration.
+    * If you install function core tools with chocolatey, you may not able to get the path with `where func`, please search the func in chocolate lib folder ([refer](https://chocolatey.org/courses/getting-started/installation-in-detail)) and set the result in function run configuration.
 - Mac/Linux: Please execute `which func` in bash
