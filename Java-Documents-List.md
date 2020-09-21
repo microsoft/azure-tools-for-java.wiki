@@ -1,11 +1,11 @@
 ## Azure Web Apps
 
 ### Quickstart
- * [Quickstart: Create a Java app on Azure App Service - Azure App Service | Microsoft Docs](https://docs.microsoft.com/en-us/azure/app-service/quickstart-java) | 7.16K | 0.33
+ * [Quickstart: Create a Java app on Azure App Service - Azure App Service | Microsoft Docs](https://docs.microsoft.com/en-us/azure/app-service/quickstart-java) | HOT | 7.16K | 0.33
 
 ## Spring Boot
- * [How to use the Spring Boot Starter for Azure Key Vault | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/configure-spring-boot-starter-java-app-with-azure-key-vault) | 2.09K | 0.33
- * [Deploy a Spring Boot app to Azure with Maven | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/deploy-containerized-spring-boot-java-app-with-maven-plugin) | 0.70K | 0.31
+ * [How to use the Spring Boot Starter for Azure Key Vault | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/configure-spring-boot-starter-java-app-with-azure-key-vault) | HOT | 2.09K | 0.33
+ * [Deploy a Spring Boot app to Azure with Maven | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/deploy-containerized-spring-boot-java-app-with-maven-plugin) | HOT | 0.70K | 0.31
  * [Deploy a Spring/Tomcat app to App Service with Azure Database for MySQL | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/spring-app-service-e2e) | 0.50K | 0.27
  * [Tutorial: Linux Java app with MongoDB - Azure App Service | Microsoft Docs](https://docs.microsoft.com/en-us/azure/app-service/tutorial-java-spring-cosmosdb) | 0.50K | 0.28
 
@@ -20,16 +20,16 @@
 ##  Azure Functions
 
 ### Quickstart
- * [Create a function in Azure that responds to HTTP requests | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-azure-function-azure-cli) | 2.04K | 0.28
+ * [Create a function in Azure that responds to HTTP requests | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-azure-function-azure-cli) | HOT | 2.04K | 0.28
  * [Connect your Java function to Azure Storage | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-java) | 0.34K | 0.3
  * [Connect Azure Functions to Azure Storage using command line tools | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-add-output-binding-storage-queue-cli) | 0.06K | 0.46
  
 
 ### Local Development
- * [Work with Azure Functions Core Tools | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-local) | 24.42K | 0.34
+ * [Work with Azure Functions Core Tools | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-local) | HOT | 24.42K | 0.34
 
 ### Documents
- * [Java developer reference for Azure Functions | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-java) | 3.25K | 0.31
+ * [Java developer reference for Azure Functions | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-java) | HOT | 3.25K | 0.31
  * [Use Java and Gradle to publish a function to Azure | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-java-gradle) | 0.57K | -0.01
  * [Tutorial: Use Java functions with Azure Cosmos DB and Event Hubs | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-event-hub-cosmos-db) | 0.55K | 0.23
 
@@ -38,7 +38,7 @@
  * [Create an Azure function with Java and IntelliJ | Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-maven-intellij) | 0.81K | 0.21
 
 ### Spring Cloud
- * [Getting started with Spring Cloud Function in Azure | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/getting-started-with-spring-cloud-function-in-azure) | 1.16K | 0.32
+ * [Getting started with Spring Cloud Function in Azure | Microsoft Docs](https://docs.microsoft.com/en-us/azure/developer/java/spring-framework/getting-started-with-spring-cloud-function-in-azure) | HOT | 1.16K | 0.32
 
 
 
