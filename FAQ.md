@@ -17,7 +17,7 @@ chmod +x osx-intellij-set-path.sh
 3. How to login the National cloud in eclipse
 In intellij, there is a cloud setting to allow user to switch between cloud easily, however in eclipse, now it can not change the cloud settings as easy as intellij, you need to:
    * Create a new file “AadProvider.json” under the following folder: <userhome>\.AzureToolsForEclipse
-   * Add the following content into the file(you shall change the `CHINA` to the cloud name you want to use):
+   * Add the following content into the file(you shall change the `CHINA` to the cloud name you want to use, eg: GLOBAL, GERMAN, US_GOVERNMENT):
         ```json
         {
             "EnvironmentName": "CHINA"
