@@ -1,4 +1,4 @@
-## 1. How to login the National cloud
+## 1. How to login to national clouds
 
 - In IntelliJ, there is a plugin setting to allow user switching between cloud easily.
 
@@ -9,13 +9,13 @@
 
      ![image](https://user-images.githubusercontent.com/49381248/136506825-f78af114-1459-44cb-8cb1-85e7e949a990.png)
 
-   * Add the following content into the file(you shall change the `CHINA` to the cloud name you want to use, eg: GLOBAL, GERMAN, US_GOVERNMENT):
+   * Add the following content into the file, you shall change `CHINA` to other cloud names eg: `GLOBAL`, `GERMAN`, `US_GOVERNMENT`:
         ```json
         {
             "EnvironmentName": "CHINA"
         }
         ```
-   * Restart Eclipse
+   * Save the file and restart Eclipse
 
 ## 2. Caused by: java.io.IOException: Cannot run program "func",  error=2, No such file or directory
 
