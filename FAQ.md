@@ -14,13 +14,21 @@ chmod +x osx-intellij-set-path.sh
     * If you install function core tools with chocolatey, you may not able to get the path with `where func`, please search the func in chocolate lib folder ([refer](https://chocolatey.org/courses/getting-started/installation-in-detail)) and set the result in function run configuration.
 - Mac/Linux: Please execute `which func` in bash
 
-3. How to login the National cloud in eclipse
-In intellij, there is a cloud setting to allow user to switch between cloud easily, however in eclipse, now it can not change the cloud settings as easy as intellij, you need to:
+3. How to login the National cloud
+
+- In IntelliJ, there is a plugin setting to allow user switching between cloud easily.
+
+   ![image](https://user-images.githubusercontent.com/49381248/136506775-44d2fba8-f514-47b8-b0a8-b2e237219cf8.png)
+
+- In Eclipse, you need to:
    * Create a new file “AadProvider.json” under the following folder: `<userhome>\.AzureToolsForEclipse`
+
+     ![image](https://user-images.githubusercontent.com/49381248/136506825-f78af114-1459-44cb-8cb1-85e7e949a990.png)
+
    * Add the following content into the file(you shall change the `CHINA` to the cloud name you want to use, eg: GLOBAL, GERMAN, US_GOVERNMENT):
         ```json
         {
             "EnvironmentName": "CHINA"
         }
         ```
-   * Restart eclipse
+   * Restart Eclipse
