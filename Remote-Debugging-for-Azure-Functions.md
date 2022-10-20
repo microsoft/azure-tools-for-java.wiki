@@ -1,4 +1,3 @@
-## Remote Debugging for Azure Functions
 **Enable Remote Debugging**
 
 When enable remote debugging for Java functions in Azure toolkit, the following configurations of the selected Function App will be changed:
