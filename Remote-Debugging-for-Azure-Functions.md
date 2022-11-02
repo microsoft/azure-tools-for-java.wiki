@@ -1,3 +1,4 @@
+### Remote Debugging for Azure Functions
 **Enable Remote Debugging**
 
 When enable remote debugging for Java functions in Azure toolkit, the following configurations of the selected Function App will be changed:
@@ -15,3 +16,8 @@ When disable remote debugging for Java functions in Azure toolkit, the following
 - `HTTP_PLATFORM_DEBUG_PORT`
 - `JAVA_OPTS`
     * `-Djava.net.preferIPv4Stack=true`, `-Xdebug`, `-Xrunjdwp:*` will be removed from your `JAVA_OPTS`, if there is no more configuration left, `JAVA_OPTS` will also be removed from your app settings
+
+
+### Known Issues
+##### Remote debugging could only be enabled for one Function App in one app service plan
+To enable remote debugging, toolkit will enable jdwp with port `8898` in function host, and function in same service plan share same environment. If remote debugging is enabled for multi-functions in same app service plan, there will be port conflicts which will break the function host. If you want to debug multi-function apps in same service plan, please update `HTTP_PLATFORM_DEBUG_PORT` and `JAVA_OPTS` manually to avoid the conflicts.
